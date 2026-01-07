@@ -1,0 +1,41 @@
+@font-face {
+  font-family: 'Lahzeh';
+  src: url('./fonts/lahzeh-faNum-webfonts/woff2/Lahzeh-FaNum-Medium.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Lahzeh';
+  box-sizing: border-box;
+  background: #faf8f8;
+  color: #222222;
+}
+
+@keyframes fadeOverlay {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeContent {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.fade-overlay {
+  animation: fadeOverlay 0.25s ease-out;
+}
+
+.fade-content {
+  animation: fadeContent 0.3s ease-out;
+}
